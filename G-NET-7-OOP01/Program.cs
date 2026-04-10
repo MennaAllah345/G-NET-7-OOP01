@@ -71,6 +71,56 @@ namespace G_NET_7_OOP01
             //- Make maintenance easier
             #endregion
             #endregion
+
+            #region Part 02 :
+                //Console.Write("Enter Movie Name: ");
+                //string movie = Console.ReadLine();
+
+                //Console.Write("Enter Ticket Type (0 = Standard , 1 = VIP , 2 = IMAX ): ");
+                //int typeInput = int.Parse(Console.ReadLine());
+                //TicketType type = (TicketType)typeInput;
+
+                //Console.Write("Enter Seat Row (A, B, C...): ");
+                //char row = char.Parse(Console.ReadLine());
+
+                //Console.Write("Enter Seat Number: ");
+                //int number = int.Parse(Console.ReadLine());
+
+                //Console.Write("Enter Price: ");
+                //double price = double.Parse(Console.ReadLine());
+
+                //Console.Write("Enter Discount Amount: ");
+                //double discount = double.Parse(Console.ReadLine());
+
+                //Ticket ticket = new Ticket(movie, type, new Seat(row, number), price);
+
+                //double tax = 14;
+
+                //// قبل الخصم
+                //Console.WriteLine("\n===== Ticket Info =====");
+                //Console.WriteLine($"Movie   : {ticket.MovieName}");
+                //Console.WriteLine($"Type    : {ticket.Type}");
+                //Console.WriteLine($"Seat    : {ticket.Seat}");
+                //Console.WriteLine($"Price   : {price:F2}");
+                //Console.WriteLine($"Total ({tax}% tax) : {ticket.CalcTotal(tax):F2}");
+
+                //// بعد الخصم
+                //Console.WriteLine("\n===== After Discount =====");
+                //Console.WriteLine($"Discount Before : {discount:F2}");
+
+                //ticket.ApplyDiscount(ref discount);
+
+                //Console.WriteLine($"Discount After  : {discount:F2}");
+                //Console.WriteLine($"Movie   : {ticket.MovieName}");
+                //Console.WriteLine($"Type    : {ticket.Type}");
+                //Console.WriteLine($"Seat    : {ticket.Seat}");
+                //Console.WriteLine($"Price   : {(price - (discount == 0 ? 0 : 0)):F2}");
+
+                //// الحل الصح للسعر بعد الخصم
+                //double newTotal = ticket.CalcTotal(tax);
+                //Console.WriteLine($"Total ({tax}% tax) : {newTotal:F2}");
+            
+            #endregion
         }
     }
 }
